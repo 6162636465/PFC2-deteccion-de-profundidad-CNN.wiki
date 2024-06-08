@@ -3,3 +3,4 @@
 ![Figure_1](https://github.com/6162636465/PFC2-deteccion-de-profundidad-CNN/assets/40539959/47b4f419-fdcc-48eb-944e-948b2124683a)
 ![Figure_2](https://github.com/6162636465/PFC2-deteccion-de-profundidad-CNN/assets/40539959/4e64433c-4335-4c8d-8914-c8921f6b46d5)
 ![000000_10](https://github.com/6162636465/PFC2-deteccion-de-profundidad-CNN/assets/40539959/853616a2-d617-4610-8ab4-d6b207096dfb)
+![Screenshot_2](https://github.com/6162636465/PFC2-deteccion-de-profundidad-CNN/assets/40539959/26d2da07-a6a5-4296-8a19-2ca710b7cdfe)
